@@ -1,8 +1,21 @@
+/**
+ * @fileoverview HowWeBuild Section Component
+ * @description Comprehensive section showcasing capabilities, build process,
+ * and technology stack used by the team.
+ * 
+ * @visual Background: Dark theme with subtle dividers
+ * @visual Layout: 3-column grids for capabilities and process steps
+ * @visual Accent: Peach icons and phase indicators
+ */
+
 import React from 'react'
 import { Layers, Cpu, Rocket, GitBranch, Shield, Zap } from 'lucide-react'
 import { Section } from '../ui/Section'
 import { Card } from '../ui/Card'
 
+/**
+ * Technology stack items with category labels
+ */
 const techStack = [
   { name: 'React / Next.js', category: 'Frontend' },
   { name: 'Node.js / Python', category: 'Backend' },

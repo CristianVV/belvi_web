@@ -6,9 +6,9 @@
   --font-display: "Space Grotesk", system-ui, sans-serif;
   --font-accent: "Dancing Script", cursive;
 
-  --color-belvi-peach: #E79D85;
-  --color-belvi-peach-light: #F3BBA8;
-  --color-belvi-dark: #0D0D0D;
+  --color-belvi-peach: #e79d85;
+  --color-belvi-peach-light: #f3bba8;
+  --color-belvi-dark: #0d0d0d;
   --color-belvi-charcoal: #141414;
   --color-belvi-glass: rgba(255, 255, 255, 0.04);
   --color-belvi-glass-border: rgba(255, 255, 255, 0.08);
@@ -18,30 +18,45 @@
   --animate-slide-up: slide-up 0.5s ease-out;
 
   @keyframes soft-float {
-    0%, 100% { transform: translateY(0); }
-    50% { transform: translateY(-12px); }
+    0%,
+    100% {
+      transform: translateY(0);
+    }
+    50% {
+      transform: translateY(-12px);
+    }
   }
 
   @keyframes fade-in {
-    0% { opacity: 0; }
-    100% { opacity: 1; }
+    0% {
+      opacity: 0;
+    }
+    100% {
+      opacity: 1;
+    }
   }
 
   @keyframes slide-up {
-    0% { opacity: 0; transform: translateY(20px); }
-    100% { opacity: 1; transform: translateY(0); }
+    0% {
+      opacity: 0;
+      transform: translateY(20px);
+    }
+    100% {
+      opacity: 1;
+      transform: translateY(0);
+    }
   }
 }
 
 /* Base Styles */
 :root {
-  --belvi-peach: #E79D85;
-  --belvi-dark: #0D0D0D;
+  --belvi-peach: #e79d85;
+  --belvi-dark: #0d0d0d;
 }
 
 body {
   background-color: var(--color-belvi-dark);
-  color: #F4F4F5;
+  color: #f4f4f5;
   -webkit-font-smoothing: antialiased;
   overflow-x: hidden;
 }
@@ -61,39 +76,72 @@ body {
 
 .glow-text {
   font-family: "Dancing Script", cursive;
-  background: linear-gradient(to right, #E79D85, #F3BBA8);
+  background: linear-gradient(to right, #e79d85, #f3bba8);
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
   background-clip: text;
 }
 
 .nebula-hero {
-  background: radial-gradient(circle at 50% 50%, rgba(13, 13, 13, 0.4) 0%, rgba(13, 13, 13, 1) 100%),
-              url('https://images.unsplash.com/photo-1462331940025-496dfbfc7564?auto=format&fit=crop&q=80&w=2048');
-  background-size: cover;
-  background-position: center;
-  background-attachment: fixed;
+  background:
+    radial-gradient(
+      ellipse at 70% 40%,
+      rgba(231, 157, 133, 0.08) 0%,
+      transparent 50%
+    ),
+    radial-gradient(
+      circle at 50% 50%,
+      rgba(13, 13, 13, 0.3) 0%,
+      rgba(13, 13, 13, 0.95) 100%
+    ),
+    url("/images/backgrounds/hero-astronaut.png");
+  background-size: cover, cover, cover;
+  background-position:
+    center,
+    center,
+    center right;
+  background-attachment: scroll, scroll, fixed;
 }
 
 .satellite-stats {
-  background: linear-gradient(rgba(231, 157, 133, 0.85), rgba(231, 157, 133, 0.95)),
-              url('https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&q=80&w=2048');
+  background:
+    linear-gradient(
+      135deg,
+      rgba(231, 157, 133, 0.92) 0%,
+      rgba(243, 187, 168, 0.95) 100%
+    ),
+    url("/images/backgrounds/nebula-clouds.png");
   background-size: cover;
   background-position: center;
   background-attachment: fixed;
 }
 
 .rocket-formula {
-  background: radial-gradient(circle at 50% 50%, rgba(13, 13, 13, 0.6) 0%, rgba(13, 13, 13, 1) 100%),
-              url('https://images.unsplash.com/photo-1517976487492-5750f3195933?auto=format&fit=crop&q=80&w=2048');
-  background-size: cover;
-  background-position: center;
-  background-attachment: fixed;
+  background:
+    radial-gradient(
+      ellipse at 50% 60%,
+      rgba(231, 157, 133, 0.05) 0%,
+      transparent 40%
+    ),
+    radial-gradient(
+      circle at 50% 50%,
+      rgba(13, 13, 13, 0.5) 0%,
+      rgba(13, 13, 13, 0.98) 100%
+    ),
+    url("/images/backgrounds/cta-connection.png");
+  background-size: cover, cover, cover;
+  background-position: center, center, center;
+  background-attachment: scroll, scroll, fixed;
 }
 
 .section-divider {
   height: 1px;
-  background: linear-gradient(to right, transparent, rgba(255,255,255,0.05), transparent);
+  background: linear-gradient(
+    to right,
+    transparent,
+    rgba(255, 255, 255, 0.05),
+    transparent
+  );
 }
 
 /* Utility Classes */
@@ -112,10 +160,10 @@ body {
 }
 
 ::-webkit-scrollbar-track {
-  background: #0D0D0D;
+  background: #0d0d0d;
 }
 
 ::-webkit-scrollbar-thumb {
-  background: #27272A;
+  background: #27272a;
   border-radius: 10px;
 }

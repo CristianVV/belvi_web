@@ -1,3 +1,13 @@
+/**
+ * @fileoverview ServicesOverview Section Component
+ * @description Grid display of all service offerings with icons, descriptions,
+ * and technology tags linking to detailed service pages.
+ * 
+ * @visual Background: Charcoal background
+ * @visual Layout: 3-column responsive grid of glass cards
+ * @visual Interaction: Hover effects with icon scaling
+ */
+
 import React from 'react'
 import { Link } from 'react-router-dom'
 import { Bot, Target, Code, Palette, Compass } from 'lucide-react'
@@ -5,6 +15,9 @@ import { Section } from '../ui/Section'
 import { Card } from '../ui/Card'
 import { ROUTES } from '../../lib/constants'
 
+/**
+ * Service offerings with routing, icons, and tags
+ */
 const services = [
   {
     id: 'ai_automation',

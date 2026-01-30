@@ -1,7 +1,20 @@
+/**
+ * @fileoverview Testimonials Section Component
+ * @description Client testimonials displayed in glass cards with quotes,
+ * attribution, and key metric highlights.
+ * 
+ * @visual Background: Dark theme
+ * @visual Layout: 3-column grid of glass cards
+ * @visual Accent: Peach metric badges
+ */
+
 import React from 'react'
 import { Section } from '../ui/Section'
 import { Card } from '../ui/Card'
 
+/**
+ * Client testimonials with attribution and success metrics
+ */
 const testimonials = [
   {
     client: 'J&J / LifeScan',
